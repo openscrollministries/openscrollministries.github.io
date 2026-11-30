@@ -1,0 +1,40 @@
+/* Extra layout for standalone About, Start here, Shop, Contact, and study pages.
+   Color and type tokens come from lectionary/style.css. */
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:3px;border:1.5px solid var(--seal);background:var(--seal);color:var(--seal-ink)}
+.btn.alt{background:transparent;color:var(--fg);border-color:var(--rule)}
+.btn:hover{filter:brightness(1.08)}
+.feature{margin-top:48px;background:var(--panel);border:1px solid var(--rule);padding:32px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px 40px;align-items:center}
+.feature h2{margin:8px 0 14px}
+.feature .big{font-family:var(--display);font-size:3.2rem;font-weight:700;line-height:1}
+.feature .was{color:var(--muted);margin:6px 0 18px}
+.feature .was s{text-decoration-thickness:1px}
+.chips{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{border:1px solid var(--rule);padding:6px 14px;font-size:.92rem;border-radius:999px}
+.grp,.persona{margin-top:40px}
+.grp h3,.persona h3{padding-bottom:10px;border-bottom:2px solid var(--fg)}
+.persona p{margin:10px 0 0;color:var(--muted)}
+.list{list-style:none;margin:0;padding:0}
+.price{font-family:var(--mono);font-variant-numeric:tabular-nums;font-weight:500}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0 48px}
+.about{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px}
+.about h2{margin:36px 0 12px}
+.about h2:first-child{margin-top:0}
+.side{background:var(--panel);border:1px solid var(--rule);padding:24px;align-self:start}
+.side dl{margin:14px 0 0}
+.side dt{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:14px}
+.side dd{margin:2px 0 0}
+.about ol{padding-left:1.2em;max-width:62ch}
+.about li{margin-bottom:.6em}
+.sun{max-width:760px}
+.sun .refs{font-family:var(--mono);font-size:.9rem;color:var(--muted);margin-top:14px}
+.sun .card{background:var(--panel);border:1px solid var(--rule);padding:24px 26px;margin-top:28px}
+.sun .card h2{font-size:1.5rem;margin-bottom:10px}
+.sun .card ul{padding-left:1.2em;margin:12px 0 0}
+.sun .card li{margin:0 0 .6em}
+.sun .note{color:var(--muted);font-size:.92rem;margin-top:28px}
+.byline{font-family:var(--mono);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:8px}
+@media (max-width:760px){
+  .feature,.about{grid-template-columns:1fr}
+  .feature{padding:24px}
+}
