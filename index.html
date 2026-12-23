@@ -89,6 +89,7 @@ main{padding-block:44px 28px}
 .script.el{font-family:var(--greek);direction:ltr}
 .specimen .script{font-size:clamp(3.2rem,9vw,5.2rem);margin:6px 0 4px}
 .specimen .more{display:inline-block;margin-top:14px;font-size:.92rem}
+.specimen .more[hidden]{display:none}
 .specimen .tr{font-family:var(--display);font-size:1.4rem;font-style:italic}
 .specimen p{margin:12px auto 0;font-size:.92rem;color:var(--muted)}
 .specimen .label{display:block}
@@ -434,6 +435,7 @@ html,body{overflow-x:clip}
       <span class="label" id="hs-gloss" style="margin-top:6px">Hebrew · be still, let go</span>
       <p id="hs-text">The command in Psalm 46:10 is not a call to quiet meditation. It is an order to stop striving and release your grip.</p>
       <a class="more" href="#daily">Read the full entry</a>
+      <a class="more" id="hs-study" href="be-still-in-hebrew-psalm-46-10/" style="margin-left:12px">What “be still” means in Hebrew</a>
     </aside>
   </div>
 
@@ -610,6 +612,7 @@ html,body{overflow-x:clip}
       <h3>What it means</h3><p id="dw-a"></p>
       <h3>Where it comes from</h3><p id="dw-b"></p>
       <h3>How Scripture uses it</h3><p id="dw-c"></p>
+      <p id="dw-study" hidden style="margin-top:16px"><a href="be-still-in-hebrew-psalm-46-10/">What “be still” means in Hebrew: Psalm 46:10 and raphah</a></p>
     </div>
   </section>
   <details class="allwords">
@@ -812,6 +815,8 @@ html,body{overflow-x:clip}
     document.getElementById('hs-tr').textContent=w.t;
     document.getElementById('hs-gloss').textContent=w.g;
     document.getElementById('hs-text').textContent=w.a;
+    var hsStudy=document.getElementById('hs-study');
+    if(hsStudy) hsStudy.hidden=w.t!=='harpu';
   }
   var chips=document.getElementById('wordchips');
   function daily(i){
@@ -823,6 +828,8 @@ html,body{overflow-x:clip}
     document.getElementById('dw-b').textContent=w.b;
     document.getElementById('dw-c').textContent=w.c;
     document.getElementById('dw-kicker').textContent='From the word archive';
+    var dwStudy=document.getElementById('dw-study');
+    if(dwStudy) dwStudy.hidden=w.t!=='harpu';
     Array.prototype.forEach.call(chips.children,function(b,k){b.setAttribute('aria-pressed',k===i?'true':'false');});
   }
   WORDS.forEach(function(w,i){
